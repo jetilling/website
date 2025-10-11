@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>jetilling</title>
+
+    <!-- Scripts -->
+    <!-- <script src="{{ asset('js/app.js') }}" defer></script> -->
+    <script src="./javascript/enter.js"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" type="text/css" href="./styles/reset.css" />
+    <link rel="stylesheet" type="text/css" href="./styles/fonts.css" />
+    <link rel="stylesheet" type="text/css" href="./styles/landing.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="./styles/generic-styling.css"
+    />
+    <link rel="stylesheet" type="text/css" href="./styles/media-queries.css" />
+  </head>
+  <body class="white-b border-none h-100vh">
+    <div class="h-100p flex sm-flex-col justify-center align-center">
+      <h2 class="mr-30 font-23 sm-text-center">
+        Welcome! If you dare to enter, knock 6 times...
+      </h2>
+      <div
+        class="w-200px h-300px light-black-b b-1 b-tl-radius-50p b-tr-radius-50p door"
+        onClick="knock()"
+      ></div>
+    </div>
+  </body>
+</html>
