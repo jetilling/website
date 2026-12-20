@@ -94,6 +94,10 @@
   margin-bottom: 10px;
 }
 
+.door {
+  cursor: pointer;
+}
+
 .door:active {
   box-shadow: inset 0px 0px 40px 40px #493710;
 }
@@ -1044,16 +1048,6 @@
   overflow-x: hidden;
 }
 
-/* Background */
-.huggins-background {
-  background: url("../images/laurianne-huggins-unsplash.jpg");
-  background-position: -2000px -2000px;
-}
-
-.tao-background {
-  background: url("../images/toa-heftiba-unsplash.jpg");
-}
-
 /* Hover */
 .hover-underline:hover {
   text-decoration: underline;
@@ -1119,4 +1113,36 @@
   width: 100%;
   margin-top: 50px;
   margin-bottom: 50px;
+}
+
+/* Nav */
+.nav-links {
+  gap: 24px;
+}
+
+.nav-links a:hover,
+.nav-links a[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-color: #0092d9;
+  text-decoration-thickness: 4px;
+  text-underline-offset: 6px;
+}
+
+/* Focus */
+:focus-visible {
+  outline: 3px solid #0092d9;
+  outline-offset: 3px;
+}
+
+/* Motion */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (max-width: 1199px) {
+  .nav-links {
+    gap: 8px;
+  }
 }

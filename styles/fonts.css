@@ -1,29 +1,35 @@
 @font-face {
   font-family: Chango;
-  src: url('/fonts/Chango/Chango-Regular.ttf');
+  src: url('/fonts/Chango/Chango-Regular.ttf') format('truetype');
+  font-display: swap;
 }
 
 @font-face {
   font-family: Lora;
-  src: url('/fonts/Lora/static/Lora-Regular.ttf');
+  src: url('/fonts/Lora/static/Lora-Regular.ttf') format('truetype');
+  font-display: swap;
 }
 
 @font-face {
   font-family: Chicle;
-  src: url('/fonts/Chicle/Chicle-Regular.ttf');
+  src: url('/fonts/Chicle/Chicle-Regular.ttf') format('truetype');
+  font-display: swap;
 }
 
 @font-face {
   font-family: Modak;
-  src: url('/fonts/Modak/Modak-Regular.ttf');
+  src: url('/fonts/Modak/Modak-Regular.ttf') format('truetype');
+  font-display: swap;
 }
 
 @font-face {
   font-family: Titan_One;
-  src: url('/fonts/Titan_One/TitanOne-Regular.ttf');
+  src: url('/fonts/Titan_One/TitanOne-Regular.ttf') format('truetype');
+  font-display: swap;
 }
 
 @font-face {
   font-family: Kanit-Bold;
-  src: url('/fonts/Kanit/Kanit-Bold.ttf');
+  src: url('/fonts/Kanit/Kanit-Bold.ttf') format('truetype');
+  font-display: swap;
 }

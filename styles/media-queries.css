@@ -10,7 +10,7 @@
 }
 
 /* Large (lg) */
-@media (min-width: 1024px) {
+@media (min-width: 1200px) {
   .main-body {
   }
 
@@ -45,8 +45,8 @@
   }
 }
 
-/* Small (sm) */
-@media (max-width: 640px) {
+/* Small (sm): everything below lg, so tablets and small laptops get the stacked layout too */
+@media (max-width: 1199px) {
   .link {
     font-size: 22px;
   }

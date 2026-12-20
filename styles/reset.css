@@ -47,3 +47,9 @@ table {
     border-spacing: 0;
 }
 
+/* width/height attributes reserve space while images load; CSS still sets the size */
+img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+}

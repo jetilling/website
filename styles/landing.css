@@ -333,6 +333,7 @@ body {
 }
 
 .create-card {
+  position: relative;
   background: white;
   width: 300px;
   display: flex;
@@ -345,8 +346,24 @@ body {
 }
 
 .create-card:hover {
-  transform: scale(1.1);
-  cursor: pointer;
+  transform: scale(1.05);
+}
+
+/* Stretch the link so the whole card is clickable */
+.create-card-footer a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .create-card {
+    transition: none;
+  }
+
+  .create-card:hover {
+    transform: none;
+  }
 }
 
 .create-card-icon {
