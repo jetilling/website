@@ -10,7 +10,7 @@
 }
 
 /* Large (lg) */
-@media (min-width: 1024px) {
+@media (min-width: 1200px) {
   .main-body {
   }
 
@@ -45,16 +45,8 @@
   }
 }
 
-/* Small (sm) */
-@media (max-width: 640px) {
-  .link {
-    font-size: 22px;
-  }
-
-  .title {
-    font-size: 80px;
-  }
-
+/* Small (sm): everything below lg, so tablets and small laptops get the stacked layout too */
+@media (max-width: 1199px) {
   .side-nav-section {
     flex-direction: column;
   }
@@ -72,11 +64,6 @@
     width: 1000px;
     position: relative;
     right: 300px;
-  }
-
-  .sm-fancy-border {
-    border-bottom: 10px solid #441a49;
-    height: 50px;
   }
 
   .job-box-title {
@@ -201,48 +188,6 @@
     max-width: 250px;
   }
 
-  /* Font Size */
-
-  .sm-font-12 {
-    font-size: 12px;
-  }
-
-  .sm-font-14 {
-    font-size: 14px;
-  }
-
-  .sm-font-16 {
-    font-size: 16px;
-  }
-
-  .sm-font-26 {
-    font-size: 26px;
-  }
-
-  .sm-font-30 {
-    font-size: 30px;
-  }
-
-  .sm-font-36 {
-    font-size: 36px;
-  }
-
-  .sm-font-38 {
-    font-size: 38px;
-  }
-
-  .sm-font-42 {
-    font-size: 42px;
-  }
-
-  .sm-font-50 {
-    font-size: 50px;
-  }
-
-  .sm-font-55 {
-    font-size: 55px;
-  }
-
   /* Position */
 
   .sm-top-80 {
@@ -356,5 +301,61 @@
 
   .sm-border-none {
     border: none;
+  }
+}
+
+/* Text sizes only shrink on phones */
+@media (max-width: 640px) {
+  .link {
+    font-size: 22px;
+  }
+
+  .title {
+    font-size: 80px;
+  }
+
+  .sm-fancy-border {
+    border-bottom: 10px solid #441a49;
+    height: 50px;
+  }
+
+  .sm-font-12 {
+    font-size: 12px;
+  }
+
+  .sm-font-14 {
+    font-size: 14px;
+  }
+
+  .sm-font-16 {
+    font-size: 16px;
+  }
+
+  .sm-font-26 {
+    font-size: 26px;
+  }
+
+  .sm-font-30 {
+    font-size: 30px;
+  }
+
+  .sm-font-36 {
+    font-size: 36px;
+  }
+
+  .sm-font-38 {
+    font-size: 38px;
+  }
+
+  .sm-font-42 {
+    font-size: 42px;
+  }
+
+  .sm-font-50 {
+    font-size: 50px;
+  }
+
+  .sm-font-55 {
+    font-size: 55px;
   }
 }

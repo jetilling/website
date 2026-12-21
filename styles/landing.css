@@ -333,6 +333,7 @@ body {
 }
 
 .create-card {
+  position: relative;
   background: white;
   width: 300px;
   display: flex;
@@ -345,8 +346,24 @@ body {
 }
 
 .create-card:hover {
-  transform: scale(1.1);
-  cursor: pointer;
+  transform: scale(1.05);
+}
+
+/* Stretch the link so the whole card is clickable */
+.create-card-footer a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .create-card {
+    transition: none;
+  }
+
+  .create-card:hover {
+    transform: none;
+  }
 }
 
 .create-card-icon {
@@ -386,4 +403,67 @@ body {
   position: absolute;
   top: 60%;
   max-width: 1400px;
+}
+
+/* What I do */
+.job-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.job-grid .job-box {
+  margin: 0;
+  min-height: 0;
+  padding: 20px;
+  color: white;
+}
+
+.job-items {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.job-items-2col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.job-item p + p {
+  margin-top: 10px;
+}
+
+/* Same-height logo slot, so the text under each logo lines up */
+.job-logo {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.job-logo img {
+  max-height: 70px;
+  max-width: 160px;
+}
+
+@media (max-width: 1199px) {
+  .job-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .job-box-wide {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .job-grid,
+  .job-items-2col {
+    grid-template-columns: 1fr;
+  }
 }

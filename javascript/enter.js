@@ -1,17 +1,15 @@
-var knockCount = 0;
+let knockCount = 0;
 
-function knock() {
+document.querySelector(".door")?.addEventListener("click", () => {
   knockCount++;
 
   if (knockCount >= 6) {
     location.href = "/secret-code.html";
   }
-}
+});
 
-window.addEventListener("input", function (event) {
-  var value = event.target.value;
-
-  if (value === "25") {
+document.querySelector("input")?.addEventListener("input", (event) => {
+  if (event.target.value === "25") {
     event.target.value = "";
     location.href = "/mysterious-geometric-cavern.html";
   }

@@ -1,35 +1,31 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>jetilling</title>
+    <title>Dare to enter? | Josh Tilling</title>
+    <link rel="icon" type="image/png" href="/assets/favicon.png" />
 
-    <!-- Scripts -->
-    <!-- <script src="{{ asset('js/app.js') }}" defer></script> -->
-    <script src="./javascript/enter.js"></script>
+    <script src="./javascript/enter.js" defer></script>
 
     <!-- Styles -->
-    <link rel="stylesheet" type="text/css" href="./styles/reset.css" />
-    <link rel="stylesheet" type="text/css" href="./styles/fonts.css" />
-    <link rel="stylesheet" type="text/css" href="./styles/landing.css" />
+    <link rel="stylesheet" type="text/css" href="./styles/reset.css?v=20261221" />
+    <link rel="stylesheet" type="text/css" href="./styles/fonts.css?v=20261221" />
+    <link rel="stylesheet" type="text/css" href="./styles/landing.css?v=20261221" />
     <link
       rel="stylesheet"
       type="text/css"
-      href="./styles/generic-styling.css"
+      href="./styles/generic-styling.css?v=20261221"
     />
-    <link rel="stylesheet" type="text/css" href="./styles/media-queries.css" />
+    <link rel="stylesheet" type="text/css" href="./styles/media-queries.css?v=20261221" />
   </head>
   <body class="white-b border-none h-100vh">
     <div class="h-100p flex sm-flex-col justify-center align-center">
       <h2 class="mr-30 font-23 sm-text-center">
         Welcome! If you dare to enter, knock 6 times...
       </h2>
-      <div
-        class="w-200px h-300px light-black-b b-1 b-tl-radius-50p b-tr-radius-50p door"
-        onClick="knock()"
-      ></div>
+      <button type="button" class="w-200px h-300px light-black-b b-1 b-tl-radius-50p b-tr-radius-50p door" aria-label="Knock on the door"></button>
     </div>
   </body>
 </html>
